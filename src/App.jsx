@@ -2317,8 +2317,13 @@ export default function App() {
 
   const getInitialPage = () => {
     const path = window.location.pathname;
-    if (path.startsWith('/admin')) return 'admin';
-    if (path.startsWith('/portfolio')) return 'portfolio';
+    const hash = window.location.hash;
+    if (path.includes('/admin') || hash.includes('/admin') || hash === '#admin') return 'admin';
+    if (path.includes('/portfolio') || hash.includes('/portfolio') || hash === '#portfolio') return 'portfolio';
+    if (path.includes('/team') || hash.includes('/team') || hash === '#team') return 'team';
+    if (path.includes('/careers') || hash.includes('/careers') || hash === '#careers') return 'careers';
+    if (path.includes('/newsletter') || hash.includes('/newsletter') || hash === '#newsletter') return 'newsletter';
+    if (path.includes('/presskit') || hash.includes('/presskit') || hash === '#presskit') return 'presskit';
     return 'home';
   };
 
@@ -2338,7 +2343,11 @@ export default function App() {
   useEffect(() => {
     const handlePopState = () => _setPage(getInitialPage());
     window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('hashchange', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('hashchange', handlePopState);
+    };
   }, []);
 
   useEffect(() => {
