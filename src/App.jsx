@@ -533,7 +533,7 @@ function Header({ currentPage, setPage }) {
         <button onClick={() => setPage('home')} className="flex items-center gap-3 group" data-hover="true">
           <div className="relative w-10 h-10 rounded-lg overflow-hidden"
             style={{ background: '#0B0F19' }}>
-            <img src="/fulfilledge/logo.png" alt="Fulfilledge" className="w-full h-full object-contain"
+            <img src="/logo.png" alt="Fulfilledge" className="w-full h-full object-contain"
               style={{ mixBlendMode: 'multiply' }} />
           </div>
           <span className="font-display font-bold text-xl tracking-tight group-hover:text-cyan-400 transition-colors">
@@ -1084,7 +1084,7 @@ function AboutSection() {
           <div className="animate-spin-slow relative">
             <div className="w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden neon-glow"
               style={{ background: 'linear-gradient(135deg, rgba(59,130,246,0.1), rgba(6,182,212,0.05))' }}>
-              <img src="/fulfilledge/logo.png" alt="Fulfilledge Logo" className="w-full h-full object-contain p-8"
+              <img src="/logo.png" alt="Fulfilledge Logo" className="w-full h-full object-contain p-8"
                 style={{ mixBlendMode: 'multiply', filter: 'drop-shadow(0 0 20px rgba(59,130,246,0.3))' }} />
             </div>
             {/* Orbiting dots */}
@@ -1374,7 +1374,7 @@ function Footer({ setPage, setLegalModal }) {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-10 h-10 rounded-lg overflow-hidden" style={{ background: '#0B0F19' }}>
-                <img src="/fulfilledge/logo.png" alt="Fulfilledge" className="w-full h-full object-contain" style={{ mixBlendMode: 'multiply' }} />
+                <img src="/logo.png" alt="Fulfilledge" className="w-full h-full object-contain" style={{ mixBlendMode: 'multiply' }} />
               </div>
               <span className="font-display font-bold text-xl">Fulfill<span className="neon-text">edge</span></span>
             </div>
